@@ -27,7 +27,10 @@ Run applicable formatting, lint, build, unit, integration, contract and migratio
 Use least-privilege CI permissions and reviewed pinned actions. Avoid logging personal data. Add useful structured logs, metrics and correlation IDs without exposing secrets.
 
 ## Delivery
-- Link changes to GitHub issues. Prefer feature branches and pull requests; do not merge or deploy without authorization.
+- All repository changes (code, documentation, diagrams, ADRs, infrastructure, configuration, workflows and generated artifacts) MUST use a dedicated feature branch from main and a pull request targeting main.
+- Direct writes to main are prohibited without exception, including trivial fixes. Never bypass branch protection, force-push main, merge pull requests or enable auto-merge. The repository owner alone reviews and merges changes.
+- Use descriptive branch names such as feature/7-recurring-task-scheduling, docs/architecture-diagrams or fix/issue-description. Link the relevant issue when available.
+- Open a reviewable PR with scope, rationale, testing evidence, limitations and a review checklist. Address requested changes on the same branch; request renewed review after changes. Do not treat automated checks as human approval.
 - Update documentation and ADRs with changes. Keep README implementation status accurate.
 - Do not silently expand scope, add dependencies or alter public contracts; explain trade-offs.
 - Before completing, summarize changes, tests, limitations and unresolved decisions.
