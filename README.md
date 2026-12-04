@@ -1,5 +1,16 @@
 # FamilyFlow
 
+![Status](https://img.shields.io/badge/status-pre--MVP-orange)
+![Architecture](https://img.shields.io/badge/architecture-modular%20monolith-blue)
+![API](https://img.shields.io/badge/API-OpenAPI-6BA539?logo=openapiinitiative&logoColor=white)
+![Backend planned](https://img.shields.io/badge/backend-Go%20(planned)-00ADD8?logo=go&logoColor=white)
+![Frontend planned](https://img.shields.io/badge/frontend-React%20(planned)-61DAFB?logo=react&logoColor=black)
+![Database planned](https://img.shields.io/badge/database-PostgreSQL%20(planned)-4169E1?logo=postgresql&logoColor=white)
+![Automation planned](https://img.shields.io/badge/automation-n8n%20(planned)-EA4B71?logo=n8n&logoColor=white)
+![Cloud native](https://img.shields.io/badge/direction-cloud--native-326CE5?logo=kubernetes&logoColor=white)
+[![Issues](https://img.shields.io/github/issues/sewei9/FamilyFlow)](https://github.com/sewei9/FamilyFlow/issues)
+[![Pull requests](https://img.shields.io/github/issues-pr/sewei9/FamilyFlow)](https://github.com/sewei9/FamilyFlow/pulls)
+
 **Less mental load. More family time.**
 
 FamilyFlow is a planned, privacy-conscious family organization platform that combines proactive reminders, shared responsibilities, workflow automation and recipe management in one coherent experience.
